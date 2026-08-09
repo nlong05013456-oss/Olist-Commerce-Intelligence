@@ -1,0 +1,26 @@
+
+=====================================================
+   DIRECT RAW DATASET EMPIRICAL VALIDATION REPORT
+=====================================================
+
+1. EXECUTIVE OVERVIEW:
+   - Total Delivered Orders: 96,478
+   - Gross Revenue (Price + Freight): R$ 15,419,773.75
+   - Merchandise Value (Price): R$ 13,221,498.11
+   - Freight Value (Freight): R$ 2,198,275.64
+   - Average Order Value (AOV): R$ 159.83
+
+2. GEOGRAPHIC DISTRIBUTION (SÃO PAULO):
+   - SP Gross Revenue: R$ 5,769,703.15 (37.42% of Total Gross Revenue)
+   - SP Orders Count: 40,501 (41.98% of Total Orders)
+
+3. CUSTOMER ACQUISITION VS RETENTION:
+   - Total Unique Customers: 93,358
+   - New Single-Purchase Customers: 90,557 (97.00%)
+   - Returning Repeat Customers: 2,801 (3.00%)
+
+4. LOGISTICS DELAY VS REVIEW SCORE (1-5 Stars):
+   - On-Time Orders Average Review Score: 4.29 / 5.00★
+   - Delayed Orders Average Review Score: 2.57 / 5.00★
+   - Severe Delay (>7 Days) Review Score: 1.73 / 5.00★
+=====================================================

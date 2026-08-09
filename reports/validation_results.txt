@@ -1,0 +1,4 @@
+=== 1. EXECUTIVE REVENUE & ORDERS ===
+ total_delivered_orders  gross_revenue_brl  merchandise_value_brl  freight_value_brl  aov_brl
+                  96478        15419773.75            13221498.11         2198275.64   159.83
+

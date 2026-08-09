@@ -1,0 +1,30 @@
+# Python / Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Database & Processed Large Cache
+*.sqlite3
+*.log
+
+# Power BI Local User Data
+*.pbix.lock
+
+# Data Directory Rules (Raw data excluded from git commit as best practice)
+data/raw/*.csv
+!data/raw/README.md
+data/processed/*.db
+!data/processed/README.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
